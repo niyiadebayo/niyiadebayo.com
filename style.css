@@ -293,6 +293,14 @@ article figure.chart figcaption { font-size: 0.72rem; line-height: 1.5; color: v
   article:has(> figure.chart) { max-width: 540px; }
   article:has(> figure.chart) > figure.chart { float: right; clear: right; width: 300px; max-width: none; margin: 0.4rem -170px 1.1rem 1.6rem; }
 }
+
+/* Tables inside essays (first used in who-keeps-it, November 2026): plain rules,
+   Archivo, no fills. Kept to the text column; cells wrap on a phone. */
+article table { width: 100%; max-width: 540px; border-collapse: collapse; margin: 1.5rem 0 1.7rem; font-size: 0.85rem; line-height: 1.45; }
+article th, article td { text-align: left; vertical-align: top; padding: 0.55rem 1rem 0.55rem 0; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+article th { font-weight: 600; border-bottom-color: color-mix(in srgb, var(--text) 55%, transparent); }
+article th:last-child, article td:last-child { padding-right: 0; }
+article td:last-child { font-variant-numeric: tabular-nums; }
 .footnotes { clear: both; }
 
 /* ── Footnotes ── */
